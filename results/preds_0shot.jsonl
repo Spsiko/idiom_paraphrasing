@@ -1,0 +1,128 @@
+{"id": 2147, "pred": [4, 5, 6], "gold": [4, 5, 6], "reply": "{\"idiom\": [4, 5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2148, "pred": [5, 6], "gold": [0], "reply": "{\"idiom\": [5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2149, "pred": [7, 8, 9], "gold": [5, 6, 7], "reply": "{\"idiom\": [7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2150, "pred": [2, 3], "gold": [1, 2], "reply": "{\"idiom\": [2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2151, "pred": [], "gold": [11, 12, 13], "reply": "The idiom here is 愛を込めて (with love / \"from Russia with love\" is a title, not an idiom). Looking for a multiword expression with non-literal meaning: 「次が〜である」 isn't idiomatic. The title words 『ロシアより愛を込めて』 are a film title, not an idiom", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2152, "pred": [8, 9, 10], "gold": [7, 8, 9], "reply": "{\"idiom\": [8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2153, "pred": [0, 1, 2], "gold": [0, 1], "reply": "{\"idiom\": [0, 1, 2]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2154, "pred": [6, 7], "gold": [7], "reply": "{\"idiom\": [6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2155, "pred": [0, 1, 2, 3, 4], "gold": [0, 1], "reply": "{\"idiom\": [0, 1, 2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2156, "pred": [7, 8], "gold": [5, 6, 7], "reply": "{\"idiom\": [7, 8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2157, "pred": [], "gold": [9], "reply": "The sentence contains a Japanese-looking part \"と似た形状である\" which is literal (\"similar in shape\"), and \"先端と吸い口から\" with \"特徴がある\" literal. The idiom: \"Figurado\" is Spanish here (cigar term), not an idiom. \"吸い口\" is \"mouthpi", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2158, "pred": [6, 7], "gold": [7], "reply": "{\"idiom\": [6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2159, "pred": [8, 9, 10, 11, 12], "gold": [0], "reply": "{\"idiom\": [8, 9, 10, 11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2160, "pred": [2, 3], "gold": [1, 2, 3], "reply": "{\"idiom\": [2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2161, "pred": [6, 8, 9], "gold": [3], "reply": "{\"idiom\": [6, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2163, "pred": [], "gold": [8], "reply": "The sentence: 同じ文章はmixi日記にもアップされています。 \"同じ\" is not an idiom here, it's a literal modifier. No idiomatic expression is apparent; \"アップされる\" (uploaded) is literal. But the task says each sentence contains exactly one idiom. Candidates: \"", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2164, "pred": [], "gold": [3, 4, 5], "reply": "{\"idiom\": []}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2165, "pred": [6, 7, 8], "gold": [6], "reply": "{\"idiom\": [6, 7, 8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2166, "pred": [], "gold": [2], "reply": "Looking at the sentence: \"翌日、党本部から事務局の幹部が県連を訪れて陳謝。\" The idiom here is 頭を下げる-like expression? Actually the multiword expression is 訪れて陳謝 — no. \"陳謝\" is a single word. The idiom-like unit could", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2167, "pred": [6, 7, 8, 9], "gold": [6, 7, 8], "reply": "The idiom here is 気になった (ki ni natta, \"caught my interest / became curious about\"), spanning words 6, 7, 8 and 9 (気 に なっ た). Note: the instruction says each sentence contains exactly one idiom, and 気になる is the clearest one.\n\n{\"idiom\": [6", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2168, "pred": [], "gold": [2], "reply": "The idiom here is 驚いたり嫌がったりしない... Let me think. The sentence: それが当たり前、普通であって、驚いたり嫌がったりしない。 No standard idiom with 当たり前 spanning these words... The candidate idiom is \"当たり前\" (obvious) which is a n", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2169, "pred": [0, 1, 2, 3], "gold": [0, 1, 2, 3], "reply": "{\"idiom\": [0, 1, 2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2170, "pred": [0, 1, 2, 3], "gold": [10], "reply": "{\"idiom\": [0, 1, 2, 3]}\n\nWait—that's incorrect reasoning on my part; let me correct. The idiom here is 遺体のそばに... no. The multiword expression is \"みられる/みられています\" as \"is thought/believed to be,\" spanning words 8–9 and 32–", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2171, "pred": [13, 14, 15, 16], "gold": [13, 14, 15], "reply": "{\"idiom\": [13, 14, 15, 16]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2172, "pred": [], "gold": [22, 23, 24], "reply": "The idiom here is 一方的に…切ってしまう? Not quite idiomatic. The idiom is 返事を待たずに — no. Likely 電話を切る is literal. The idiom candidate: 一方的 + 電話を切る? Hmm. Better: 「返事も待たずに」 is a", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2173, "pred": [8, 9, 10, 11, 12, 13], "gold": [8, 9, 10], "reply": "{\"idiom\": [8, 9, 10, 11, 12, 13]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2174, "pred": [11, 12], "gold": [0], "reply": "{\"idiom\": [11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2175, "pred": [2, 3, 4], "gold": [2, 3, 4], "reply": "{\"idiom\": [2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2176, "pred": [], "gold": [14], "reply": "Looking at the sentence, the idiom is 相殺も反撃もされにくい... but the clearly idiomatic expression here is \"放物線を描く\" (to draw a parabola), which is literal. The non-literal idiom is \"相手の飛び道具に相殺も反撃もされにくい\"? That's not", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2177, "pred": [7, 8, 9], "gold": [0], "reply": "{\"idiom\": [7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2178, "pred": [5], "gold": [12], "reply": "Looking at the sentence, the words \"暮らす\" (to live) and \"位置する\" (to be located) are not idiomatic here; the sentence is literal throughout. The one plausible multiword expression is \"人口 … が 暮らす\" is not idiomatic either. The expression \"約5万人が暮らす\" is liter", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2179, "pred": [], "gold": [3, 4, 5], "reply": "The idiom here is 憮然とした表情 — no, that's a descriptive expression. The idiomatic multiword expression is 「顔が入る」? Looking more carefully: 「署長が入ってきた」 is literal. The idiom is 「表情」 with 「憮然」 is adjectival but not id", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2181, "pred": [2, 3, 4, 5], "gold": [2], "reply": "{\"idiom\": [2, 3, 4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2182, "pred": [], "gold": [27, 28, 29], "reply": "Looking at the sentence, the idiom is 要素を強めた... Actually, the clear idiom is \"個性的な戦い方\" — no, that's literal. The best candidate is 「…ようになります」 construction, but the non-literal multiword expression here is \"〜ことで\" ... The most idiomatic unit", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2183, "pred": [7, 8, 9], "gold": [7], "reply": "{\"idiom\": [7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2184, "pred": [], "gold": [6], "reply": "The idiom here is 最高でした (superlative \"was the best\")? That's not really idiomatic. Looking for a non-literal multiword expression: 良いです... no. \"〜もいいです\" is not idiomatic either. The most plausible idiom is 手打ち... no, literal. The best candidate is \"〜が", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2185, "pred": [], "gold": [28], "reply": "Looking for an idiom: \"契機\" is not idiomatic. \"捕え られ\" is passive. \"紙職人がいた こと である\" — no. \"契機 は ... こと である\" is a grammatical pattern, not an idiom. None of these are fully non-literal multiword expressions here, but the task says each sentence", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2186, "pred": [7, 8, 9, 10], "gold": [7, 8, 9], "reply": "{\"idiom\": [7, 8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2187, "pred": [3, 4, 5], "gold": [3, 4, 5], "reply": "{\"idiom\": [3, 4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2188, "pred": [0, 1, 2, 3, 4], "gold": [2], "reply": "{\"idiom\": [0, 1, 2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2189, "pred": [16, 17, 18, 19], "gold": [14, 15, 16], "reply": "The idiom here is 地となる (to become the ground/site of), with its words split across the sentence: 地 (16, 17) ... と (17) なっ (18) た (19). Looking at the numbered words, \"の地と なった\" spans 16:地, 17:と, 18:なっ, 19:た.\n\nHm", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2190, "pred": [0, 2], "gold": [0], "reply": "{\"idiom\": [0, 2]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2191, "pred": [3, 4, 5], "gold": [3, 4, 5], "reply": "The idiom here is 度が過ぎる (tako \"go beyond the limit / excessive\"), spanning words 3, 4, 5. Also 呆れさせてしまう... but 呆れる is literal-ish \"be amazed/disgusted\". The clear idiom is 度が過ぎる.\n\n{\"id", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2192, "pred": [], "gold": [6, 7, 8], "reply": "Looking at the sentence, there's no clear multiword idiom with a non-literal meaning. \"古くから\" (since ancient times) is an adverbial phrase but is literal in meaning. \"人の営みがあり\" is literal. \"遺跡がある\" is literal.\n\nThe most plausible candidate is \"古くからの", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2193, "pred": [5, 7], "gold": [5, 6, 7], "reply": "{\"idiom\": [5, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2195, "pred": [2, 3, 4], "gold": [0], "reply": "{\"idiom\": [2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2196, "pred": [17, 18, 19], "gold": [7], "reply": "{\"idiom\": [17, 18, 19]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2197, "pred": [0, 1, 2, 3], "gold": [0, 1, 2], "reply": "{\"idiom\": [0, 1, 2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2199, "pred": [5, 6, 7], "gold": [5, 6, 7], "reply": "{\"idiom\": [5, 6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2200, "pred": [16, 17, 18], "gold": [14, 15, 16], "reply": "Looking at the sentence, the idiom is 通りとなる (as follows / to be as stated), which is a fixed expression meaning \"to be as follows.\" The words are 16 (通り) and 18 (なる), with 17 (と) between them.\n\n{\"idiom\": [16, 17, 18]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2201, "pred": [11, 12, 13], "gold": [11, 12, 13], "reply": "{\"idiom\": [11, 12, 13]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2202, "pred": [4, 5, 13], "gold": [11], "reply": "{\"idiom\": [4, 5, 13]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2203, "pred": [], "gold": [3], "reply": "{\"idiom\": []}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2205, "pred": [], "gold": [5], "reply": "The sentence: 自分の目元をもっとはっきりさせたくてここのサロンに行きました。 The idiom: 目元をはっきりさせる? Not really idiomatic. Idiom candidates: 行きました... no. \"はっきりさせる\" literal. \"目元\" hmm. Probably the", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2206, "pred": [12, 13], "gold": [4], "reply": "{\"idiom\": [12, 13]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2207, "pred": [1], "gold": [4], "reply": "Looking at the sentence: 統一教会側は約1時間で抗議活動を終了。The idiom would be 「幕を閉じる」 or similar, but here the phrase is 抗議活動を終了, which is literal. No clear idiom beyond literal wording... The task says each sentence contains exactly one", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2208, "pred": [7, 8], "gold": [6, 7, 8], "reply": "{\"idiom\": [7, 8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2209, "pred": [9, 10, 11], "gold": [9, 10, 11], "reply": "The idiom here is 気に入る (to like / take a liking to). Its words are 気 (9), に (10), and 入っ (11).\n\n{\"idiom\": [9, 10, 11]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2210, "pred": [11, 12], "gold": [6], "reply": "{\"idiom\": [11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2211, "pred": [14, 15, 16], "gold": [14, 15], "reply": "{\"idiom\": [14, 15, 16]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2212, "pred": [8, 9, 10], "gold": [13], "reply": "{\"idiom\": [8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2213, "pred": [5, 6], "gold": [6], "reply": "{\"idiom\": [5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2214, "pred": [7, 8], "gold": [9, 10], "reply": "{\"idiom\": [7, 8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2215, "pred": [], "gold": [11], "reply": "Looking at the sentence, the idiom is 「携わる」? That's not idiomatic. The multiword expression 「手がける」 (to take charge of/handle) is compositional-ish... The best candidate for a non-literal multiword expression is 「様々な部分に携わっている」? Not idiomatic either", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2216, "pred": [3, 4, 5], "gold": [3, 4, 5], "reply": "{\"idiom\": [3, 4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2217, "pred": [3, 4, 5], "gold": [7], "reply": "The idiom here is 思えないほど (unthinkably/so much that one can't imagine), spanning words 3 and 4 with 5 as part of the expression \"思えないほどの\" — but the most idiomatic fixed expression is 思えない ほど, i.e., \"to the point of being unimaginable.\"\n\n{\"", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2218, "pred": [8, 9, 10], "gold": [8], "reply": "{\"idiom\": [8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2219, "pred": [13, 14], "gold": [11], "reply": "The idiom here is 控えている (to be in store / lie ahead, \"waiting in reserve\"), spanning words 13 and 14.\n\n{\"idiom\": [13, 14]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2220, "pred": [14, 15, 16], "gold": [14, 15, 16], "reply": "The idiom here is 「くせのある」 (having a peculiarity/quirk, meaning \"eccentric/distinctive\") — words 14 (くせ), 15 (の), 16 (ある). Its meaning isn't literal \"having a habit\" in the sense of a hobby; it means \"distinctive/quir", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2221, "pred": [8, 9, 10, 11, 12], "gold": [10, 11, 12], "reply": "The idiom here is 〜たまらない (intolerable / irresistible), with 香り (8) 〜 が (9) たまり (10) ませ (11) ん (12). Actually the idiomatic expression is 「たまらない」 in the sense \"can't stand / irresistible,\" split as たまり (10) ", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2222, "pred": [4, 5, 6, 7], "gold": [4, 5, 6], "reply": "{\"idiom\": [4, 5, 6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2223, "pred": [7, 8, 9], "gold": [7, 8, 9], "reply": "The idiom is 目に(し)た... more precisely \"名を目にする\" — but the idiomatic expression here is 目にする (to see/encounter), with the particle に and verb し. The words are 7:目, 8:に, 9:し.\n\n{\"idiom\": [7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2224, "pred": [0, 1, 2, 3], "gold": [4], "reply": "{\"idiom\": [0, 1, 2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2225, "pred": [], "gold": [8, 9, 10], "reply": "The idiom here is 死の間際 (shi no magiwa, \"at the point of death\")... but it's actually a nominal expression; the idiomatic multiword unit is 間際 with 死 — however, the most fitting idiomatic expression with non-adjacent words is 側室に(し)ている? That's not idi", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2226, "pred": [], "gold": [2], "reply": "Looking at the sentence, the idiom is 「訴訟を続けている」? No — the idiomatic expression is 「後を絶たない」 style... Let's check: \"〜を続ける\" is literal. The likely idiom is 「〜と言われる」? That's grammatical, not idiomatic. The clear", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2227, "pred": [10, 11, 12], "gold": [10], "reply": "{\"idiom\": [10, 11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2228, "pred": [], "gold": [14], "reply": "This sentence contains the idiom-like expression 大和言葉で呼ばれていた, but the true idiom-type multiword expression here is not present; the sentence is about names for butterflies and moths. Looking for a non-literal multiword expression, there is none that fits clearly, so I'll pick the most plausible cand", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2229, "pred": [0, 1, 2, 3], "gold": [2], "reply": "{\"idiom\": [0, 1, 2, 3]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2230, "pred": [0, 1, 2, 3, 4, 5, 6], "gold": [0], "reply": "{\"idiom\": [0, 1, 2, 3, 4, 5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2231, "pred": [6, 7, 8, 9], "gold": [6, 7, 8], "reply": "The idiom here is 合間を縫って (aima o nutte), \"in the gaps between,\" meaning to find time amid other tasks. The words are 6 (合間), 7 (を), 8 (ぬっ), and 9 (て).\n\n{\"idiom\": [6, 7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2233, "pred": [7], "gold": [0], "reply": "{\"idiom\": [7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2234, "pred": [0, 1, 2], "gold": [0, 1, 2], "reply": "{\"idiom\": [0, 1, 2]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2235, "pred": [2, 3, 6, 7], "gold": [2, 3, 6], "reply": "{\"idiom\": [2, 3, 6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2236, "pred": [], "gold": [12], "reply": "The idiom here is 掛け声 (kakegoe)... but that's a literal compound meaning \"call/shout.\" The expression with non-literal meaning spanning words: 掛け声で進む? Not idiomatic. The most fitting multiword idiom is 掛け声 is not idiom. Looking at the s", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2237, "pred": [5, 6], "gold": [6], "reply": "{\"idiom\": [5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2238, "pred": [8], "gold": [0], "reply": "{\"idiom\": [8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2239, "pred": [10, 11, 12], "gold": [2], "reply": "{\"idiom\": [10, 11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2240, "pred": [], "gold": [10], "reply": "The idiom here is 答えられなかった... no, the idiom is 答えられ... Let me reconsider: \"崖っぷち\" (cliff edge, meaning being at the brink of disaster) is a noun-like expression, but the idiom spanning words is \"崖っぷちから\" ... The clear idiomat", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2241, "pred": [0], "gold": [2], "reply": "{\"idiom\": [0]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2242, "pred": [8, 9, 10], "gold": [8, 9, 10], "reply": "The idiom here is 気にする (to mind / care about), split as 気 (8) に (9) し (10).\n\n{\"idiom\": [8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2243, "pred": [], "gold": [17], "reply": "Looking at the sentence, the idiom is 目標を上回る? No — the idiomatic expression here is \"それを…上回る\" is literal. The multiword idiom is 水準となる? Not idiomatic either. The clearest non-literal multiword expression is \"〜を上回る\" as a verb phrase mea", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2244, "pred": [2, 3, 4], "gold": [2], "reply": "{\"idiom\": [2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2245, "pred": [15, 16, 17, 18], "gold": [10], "reply": "{\"idiom\": [15, 16, 17, 18]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2246, "pred": [8, 9], "gold": [6], "reply": "{\"idiom\": [8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2248, "pred": [], "gold": [9], "reply": "The idiom here is 手を持つ? Not quite. Looking at the sentence: \"離れた場所のものでも操作できる「遠隔操作のアリス」を持つ。\" The idiomatic expression is 離れた場所 — no, that is literal. The idiom is 手を持つ? There isn't ", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2250, "pred": [2, 6], "gold": [4], "reply": "{\"idiom\": [2, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2251, "pred": [2, 3, 4], "gold": [6], "reply": "{\"idiom\": [2, 3, 4]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2252, "pred": [8, 9, 10, 11, 12], "gold": [2], "reply": "{\"idiom\": [8, 9, 10, 11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2253, "pred": [9, 10, 11, 12, 13], "gold": [2], "reply": "{\"idiom\": [9, 10, 11, 12, 13]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2255, "pred": [4, 5, 6], "gold": [3, 4, 5], "reply": "{\"idiom\": [4, 5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2256, "pred": [6, 7], "gold": [0], "reply": "{\"idiom\": [6, 7]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2257, "pred": [4, 5, 6], "gold": [3, 4, 5, 6], "reply": "{\"idiom\": [4, 5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2258, "pred": [], "gold": [5], "reply": "The idiom here is 希望通り… no—the idiom is 話が違う? Let's identify: 「就職がかなう」 is literal-ish; the idiomatic expression is 「資格を取る」 no. The clear idiom: 「希望通り」 is not idiomatic. The sentence: 資格も", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2259, "pred": [0, 1], "gold": [0], "reply": "{\"idiom\": [0, 1]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2260, "pred": [11, 12, 13, 14], "gold": [11, 12, 13], "reply": "The idiom here is 〜ようになった (\"came to ...\"), a grammatical pattern meaning \"came to be (such that)\". The words are 11 よう, 12 に, 13 なっ, 14 た.\n\n{\"idiom\": [11, 12, 13, 14]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2261, "pred": [], "gold": [2], "reply": "{\"idiom\": []}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2262, "pred": [], "gold": [20, 21, 22], "reply": "The idiom here is 見えないようにしてきました... Let's identify: 首元 (neck) is literal. The idiomatic expression is 首元 is not idiom. \"見えないようにする\" is a compositional expression. Idioms in this sentence: \"なるべく...ようにする\" is grammatical. Possib", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2263, "pred": [4, 5], "gold": [4], "reply": "{\"idiom\": [4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2264, "pred": [9, 10, 11, 12], "gold": [9], "reply": "{\"idiom\": [9, 10, 11, 12]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2265, "pred": [7, 8, 9, 10], "gold": [18], "reply": "{\"idiom\": [7, 8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2266, "pred": [], "gold": [10], "reply": "The idiom here is \"猫ではない\" ... but that's literal. The idiomatic expression is \"見た目も性質も猫に近い\"? Not idiomatic either. A plausible idiom: 大型の闘犬と同じくらいの大きさ... no. The best candidate is \"見た目も性質も\" ", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2267, "pred": [0, 1, 2], "gold": [0, 1, 2], "reply": "{\"idiom\": [0, 1, 2]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2268, "pred": [], "gold": [13, 14, 15], "reply": "The idiom here is 気持ちの良い... actually the idiom is 気持ちがいい? That's literal-ish. Looking for a non-literal multiword expression: 通っても... no. \"いつ通っても\" is grammatical. The best candidate is 気持ちの良い as a compositional adjective, not id", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2269, "pred": [], "gold": [7], "reply": "This sentence is literal (describing a location), with no idiom present. However, the task states each sentence contains exactly one idiom, so the closest candidate is \"位置する\" as a verbal expression, but it is not figurative. The most plausible multiword unit is 位置する (to be located), which is a compound verb with a fixed", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2270, "pred": [4, 5], "gold": [8], "reply": "{\"idiom\": [4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2271, "pred": [3, 4, 5, 6], "gold": [3, 4, 5], "reply": "{\"idiom\": [3, 4, 5, 6]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2272, "pred": [7, 8, 9], "gold": [7, 8, 9], "reply": "Looking at the sentence, the idiom is 工夫を凝らす (to devise ingeniously / put effort into creative ideas). Words: 7:工夫, 8:を, 9:凝らし.\n\n{\"idiom\": [7, 8, 9]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2273, "pred": [8, 9, 10], "gold": [8, 9, 10], "reply": "{\"idiom\": [8, 9, 10]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2274, "pred": [16, 17, 18], "gold": [16, 17, 18], "reply": "The idiom is 目をつける (to take notice of / set one's eye on). Words: 16:目, 17:を, 18:つける.\n\n{\"idiom\": [16, 17, 18]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2275, "pred": [6, 8, 9, 10, 11], "gold": [2], "reply": "{\"idiom\": [6, 8, 9, 10, 11]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2276, "pred": [0, 1], "gold": [8, 9, 10], "reply": "{\"idiom\": [0, 1]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2277, "pred": [7, 8], "gold": [6], "reply": "{\"idiom\": [7, 8]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2278, "pred": [], "gold": [11], "reply": "The idiom here is 「揺れ動く」? Let's check: 大きく揺れた... not idiomatic. 「ポイントを探る」 is literal. The idiomatic expression is 「今後のポイントを探る」... Hmm. Best candidate: 「ポイントを探る」 is not fully", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2279, "pred": [22, 23, 24], "gold": [22, 23, 24], "reply": "The idiom here is 見聞を広める (broaden one's knowledge/experience through seeing and hearing). Words: 22:見聞, 23:を, 24:広め.\n\n{\"idiom\": [22, 23, 24]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2280, "pred": [0, 1, 2], "gold": [2], "reply": "{\"idiom\": [0, 1, 2]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2281, "pred": [], "gold": [0], "reply": "The idiom here is \"イメージぴったり\"? Not really an idiom in the fixed sense. Let me think: the sentence says \"明朗快活な\" (cheerful and bright), \"ヒロイン\", ... The multiword expression with non-literal meaning: \"ぴったり\" as in \"fits perfectly\"", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2282, "pred": [4, 5], "gold": [7], "reply": "{\"idiom\": [4, 5]}", "examples": [], "model": "claude-haiku-5-5"}
+{"id": 2283, "pred": [19, 20, 21], "gold": [19], "reply": "Looking at the sentence, the idiom is \"びっくりする\" (to be surprised), but the more idiomatic multiword expression here is \"びっくりした\" split across 19 and 20 with auxiliary 21. Since the idiom consists of words 19, 20, and 21 (\"びっくりし\", \"まし\",", "examples": [], "model": "claude-haiku-5-5"}
