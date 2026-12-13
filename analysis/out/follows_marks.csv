@@ -1,0 +1,8 @@
+run,wrong mark sentences,wrongly marked word changed,real idiom removed (Sonnet)
+qwen_nomark_v2,33,8,15
+qwen_pred_v2,33,16,7
+qwen14_nomark_v2,33,16,17
+qwen14_pred_v2,33,24,3
+swallow8_nomark_v2,33,13,18
+swallow8_pred_v2,33,13,17
+swallow8_pred_v3,33,27,13

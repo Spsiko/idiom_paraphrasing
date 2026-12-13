@@ -1,0 +1,21 @@
+comparison,A,B,Sonnet score A,Sonnet score B,Wilcoxon p,Holm p (20 tests),Sonnet removed A->B,McNemar p (Sonnet removed),official passes A->B,McNemar p (official),Haiku score A->B,Wilcoxon p (Haiku)
+"8B: + 'replace, don't copy'",qwen_gold,qwen_gold_v2,22.3,47.5,0.0000,0.0000,36->77,0.0000,44->83,0.0000,22.8->48.6,0.0000
+"8B: one step -> v2 prompt, no marks",qwen_nobrackets,qwen_nomark_v2,19.7,39.8,0.0000,0.0000,33->65,0.0000,52->75,0.0000,21.2->41.3,0.0000
+8B: no marks -> gold marks,qwen_nomark_v2,qwen_gold_v2,39.8,47.5,0.0300,0.3297,65->77,0.0428,75->83,0.2295,41.3->48.6,0.0316
+14B: no marks -> gold marks,qwen14_nomark_v2,qwen14_gold_v2,45.8,56.2,0.0265,0.3185,70->88,0.0153,73->93,0.0055,45.8->54.8,0.0798
+Swallow: no marks -> gold marks,swallow8_nomark_v2,swallow8_gold_v2,40.2,44.7,0.2046,1.0000,62->67,0.4421,72->79,0.2962,40.2->44.9,0.1639
+8B: no marks -> predicted marks,qwen_nomark_v2,qwen_pred_v2,39.8,37.4,0.5088,1.0000,65->60,0.4583,75->67,0.2430,41.3->37.0,0.3005
+14B: no marks -> predicted marks,qwen14_nomark_v2,qwen14_pred_v2,45.8,43.4,0.6633,1.0000,70->68,0.8899,73->74,1.0000,45.8->43.0,0.5348
+Swallow: no marks -> predicted marks,swallow8_nomark_v2,swallow8_pred_v2,40.2,43.4,0.2590,1.0000,62->66,0.5847,72->76,0.6076,40.2->43.2,0.3518
+8B: predicted -> gold marks,qwen_pred_v2,qwen_gold_v2,37.4,47.5,0.0019,0.0300,60->77,0.0005,67->83,0.0009,37.0->48.6,0.0015
+8B: + self check,qwen_pred_v2,qwen_pred_v3,37.4,49.9,0.0000,0.0003,60->82,0.0000,67->92,0.0000,37.0->52.0,0.0000
+14B: + self check,qwen14_pred_v2,qwen14_pred_v3,43.4,51.9,0.0052,0.0780,68->82,0.0013,74->88,0.0005,43.0->53.2,0.0004
+Swallow: + self check,swallow8_pred_v2,swallow8_pred_v3,43.4,58.3,0.0003,0.0044,66->89,0.0000,76->97,0.0002,43.2->56.4,0.0016
+8B: + hedge,qwen_pred_v2,qwen_hedge_pred,37.4,36.5,0.3497,1.0000,60->59,1.0000,67->64,0.4531,37.0->35.4,0.4263
+14B: + hedge,qwen14_pred_v2,qwen14_hedge_pred,43.4,39.9,0.2375,1.0000,68->63,0.4049,74->67,0.1892,43.0->41.0,0.6671
+8B: English -> Japanese prompt,qwen_gold_v2,qwen_ja_gold_v2,47.5,41.7,0.1266,1.0000,77->69,0.2005,83->73,0.0872,48.6->41.8,0.0590
+Swallow: English -> Japanese prompt,swallow8_gold_v2,swallow8_ja_gold_v2,44.7,42.1,0.5902,1.0000,67->61,0.2863,79->75,0.4807,44.9->41.9,0.6245
+gold marks: 8B -> 14B,qwen_gold_v2,qwen14_gold_v2,47.5,56.2,0.0207,0.2685,77->88,0.1352,83->93,0.1641,48.6->54.8,0.1315
+gold marks: Qwen 8B -> Swallow,qwen_gold_v2,swallow8_gold_v2,47.5,44.7,0.7076,1.0000,77->67,0.1641,83->79,0.6516,48.6->44.9,0.5966
+self check: Qwen 8B -> Swallow,qwen_pred_v3,swallow8_pred_v3,49.9,58.3,0.0073,0.1018,82->89,0.2649,92->97,0.4049,52.0->56.4,0.1443
+one step: 8B -> 14B,qwen_nobrackets,qwen14_control,19.7,20.9,0.7162,1.0000,33->31,0.8555,52->37,0.0107,21.2->20.1,0.9768

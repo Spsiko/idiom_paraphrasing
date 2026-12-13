@@ -1,0 +1,20 @@
+run,model,marks,prompt,self check,control,official score,official passes (of 128),unchanged outputs,Sonnet removed,Sonnet score,Haiku removed,Haiku score,"official pass, Sonnet not removed"
+qwen_nobrackets,Qwen3 8B,none,organizers' one step,no,(organizers' 120B baseline),36.60,52,4,33,19.73,33,21.16,19
+qwen_gold,Qwen3 8B,gold,v1: remove the idiom,no,qwen_nobrackets (marks + v1 line),32.33,44,41,36,22.27,36,22.79,8
+qwen_gold_v2,Qwen3 8B,gold,"v2: replace, don't copy",no,qwen_gold,60.71,83,16,77,47.53,75,48.57,7
+qwen_pred_v2,Qwen3 8B,predicted,v2,no,qwen_gold_v2,49.01,67,21,60,37.43,59,37.04,8
+qwen_pred_v3,Qwen3 8B,predicted,v2,yes,qwen_pred_v2,66.86,92,3,82,49.93,82,51.95,11
+qwen_nomark_v2,Qwen3 8B,none,v2 without bracket sentences,no,qwen_gold_v2,52.11,75,4,65,39.78,65,41.28,10
+qwen_ja_gold_v2,Qwen3 8B,gold,v2 in Japanese,no,qwen_gold_v2,54.05,73,37,69,41.73,68,41.80,5
+qwen_hedge_pred,Qwen3 8B,predicted,v2 + hedge sentence,no,qwen_pred_v2,46.98,64,24,59,36.46,56,35.42,6
+qwen14_control,Qwen3 14B,none,organizers' one step,no,qwen_nobrackets,26.52,37,11,31,20.90,29,20.05,6
+qwen14_gold_v2,Qwen3 14B,gold,v2,no,qwen_gold_v2,68.54,93,26,88,56.25,85,54.82,6
+qwen14_nomark_v2,Qwen3 14B,none,v2 without bracket sentences,no,qwen14_gold_v2,51.57,73,1,70,45.77,70,45.77,3
+qwen14_pred_v2,Qwen3 14B,predicted,v2,no,qwen14_gold_v2,54.38,74,25,68,43.42,67,43.03,7
+qwen14_pred_v3,Qwen3 14B,predicted,v2,yes,qwen14_pred_v2,64.91,88,4,82,51.89,82,53.19,7
+qwen14_hedge_pred,Qwen3 14B,predicted,v2 + hedge sentence,no,qwen14_pred_v2,49.46,67,35,63,39.91,63,40.95,4
+swallow8_gold_v2,Swallow 8B,gold,v2,no,qwen_gold_v2,55.29,79,3,67,44.66,68,44.92,13
+swallow8_pred_v2,Swallow 8B,predicted,v2,no,swallow8_gold_v2,53.10,76,6,66,43.42,66,43.23,11
+swallow8_pred_v3,Swallow 8B,predicted,v2,yes,swallow8_pred_v2,68.02,97,2,89,58.27,86,56.45,10
+swallow8_nomark_v2,Swallow 8B,none,v2 without bracket sentences,no,swallow8_gold_v2,48.73,72,1,62,40.17,63,40.23,10
+swallow8_ja_gold_v2,Swallow 8B,gold,v2 in Japanese,no,swallow8_gold_v2,53.25,75,11,61,42.06,61,41.86,16
